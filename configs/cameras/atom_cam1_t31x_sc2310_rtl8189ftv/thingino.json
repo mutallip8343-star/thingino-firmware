@@ -1,0 +1,12 @@
+{
+  "gpio": {
+    "ir850": 47,
+    "ir940": 49,
+    "ircut": "52 53",
+    "mmc_power": {
+      "pin": 48,
+      "active_low": true
+    },
+    "wlan": 57
+  }
+}
